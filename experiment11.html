@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styling Demo - Trisha</title>
+ 
+  <!-- 1. External CSS: linked from a separate file -->
+  <link rel="stylesheet" href="style.css">
+ 
+  <!-- 2. Internal CSS: written inside the style element -->
+  <style>
+    /* Element selector */
+    h2 {
+      color: #1a5276;
+      border-bottom: 2px solid #1a5276;
+      padding-bottom: 4px;
+    }
+    /* ID selector */
+    #intro {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    /* Class selector */
+    .highlight {
+      background-color: #fcf3cf;
+      padding: 8px 12px;
+      border-left: 5px solid #f1c40f;
+    }
+    /* Units: px, em, rem, % and vw */
+    .px  { font-size: 18px; }
+    .em  { font-size: 1.5em; }
+    .rem { font-size: 1.2rem; }
+    .pct { width: 60%; background-color: #d6eaf8; padding: 6px; }
+    .vw  { width: 40vw; background-color: #d5f5e3; padding: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CSS Styling Demonstration</h1>
+    <p>Prepared by Trisha | Roll No. 2610990381</p>
+  </header>
+ 
+  <main>
+    <section>
+      <h2>1. Ways of Adding CSS</h2>
+      <p id="intro">CSS can be added to a webpage in three ways: inline, internal and external.</p>
+      <!-- 3. Inline CSS: written in the style attribute of the tag -->
+      <p style="color: crimson; font-weight: bold;">This line is styled using inline CSS.</p>
+      <p class="highlight">This line is styled by the internal CSS (.highlight class).</p>
+      <p class="external-note">This line is styled by the external file style.css.</p>
+    </section>
+ 
+    <section>
+      <h2>2. Colour Formats</h2>
+      <p class="c-name">Colour name: tomato</p>
+      <p class="c-hex">Hex code: #2e86c1</p>
+      <p class="c-rgb">RGB value: rgb(39, 174, 96)</p>
+      <p class="c-hsl">HSL value: hsl(282, 44%, 47%)</p>
+      <p class="c-rgba">RGBA (transparent background): rgba(231, 76, 60, 0.5)</p>
+    </section>
+ 
+    <section>
+      <h2>3. CSS Units</h2>
+      <p class="px">18px - absolute unit</p>
+      <p class="em">1.5em - relative to the parent font size</p>
+      <p class="rem">1.2rem - relative to the root font size</p>
+      <p class="pct">60% - relative to the parent width</p>
+      <p class="vw">40vw - relative to the viewport width</p>
+    </section>
+ 
+    <section>
+      <h2>4. Typography and Text Styling</h2>
+      <p class="serif">Serif font family (Georgia)</p>
+      <p class="mono">Monospace font family (Courier New)</p>
+      <p class="upper">text-transform: uppercase</p>
+      <p class="spaced">letter-spacing and word-spacing applied</p>
+      <p class="shadow">text-shadow effect</p>
+      <p class="underline">text-decoration: underline</p>
+      <p class="center">text-align: center</p>
+    </section>
+  </main>
+ 
+  <footer>
+    <p>&copy; 2026 Chitkara University | Trisha (2610990381)</p>
+  </footer>
+</body>
+</html>

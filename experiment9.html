@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Campus Hub</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; margin: 0; background: #f6f3fb; color: #2a2236; }
+    header { background: #5b3b9d; color: #fff; padding: 20px 30px; }
+    header p { margin: 4px 0 0; }
+    nav { background: #3f2674; display: flex; gap: 6px; padding: 0 22px; }
+    nav a { color: #fff; text-decoration: none; padding: 12px 18px; }
+    nav a:hover { background: #ffb703; color: #2a2236; }
+    main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+    section { background: #fff; border: 1px solid #ddd3ee; border-radius: 10px;
+              padding: 18px 22px; margin-bottom: 22px; }
+    h2 { color: #5b3b9d; margin-top: 0; }
+    ul.tasks { padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd3ee; padding: 8px; text-align: left; }
+    th { background: #ece5f8; }
+    label { display: block; margin: 12px 0 4px; font-weight: bold; }
+    input, textarea, select { width: 100%; box-sizing: border-box; padding: 8px; }
+    .tip { font-size: 0.85em; color: #5c5370; }
+    button { border: none; color: #fff; padding: 10px 22px; margin-top: 14px;
+             border-radius: 6px; font-size: 1em; cursor: pointer; }
+    .go { background: #5b3b9d; }
+    .undo { background: #8a8296; }
+    .box { padding: 10px 14px; margin: 12px 0; border-radius: 6px; }
+    .box-info { background: #e8f0ff; border-left: 6px solid #3a6ee8; }
+    .box-warn { background: #fff3d1; border-left: 6px solid #ffb703; }
+    .box-done { background: #e2f6e8; border-left: 6px solid #2f9e57; display: none; }
+    #thanks:target { display: block; }
+    footer { text-align: center; padding: 16px; color: #5c5370; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Campus Hub</h1>
+    <p>Trisha | Roll No. 2610990381 | iAlpha - Group 15</p>
+  </header>
+ 
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#work">Assignments</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+ 
+  <main>
+    <section id="dashboard">
+      <h2>Hello, Trisha!</h2>
+      <p>Here is a quick look at what needs your attention.</p>
+      <div class="box box-info">Note: Web Technologies lab file is due this Friday.</div>
+      <div class="box box-warn">Alert: Fee payment window closes on 30 November.</div>
+    </section>
+ 
+    <section id="work">
+      <h2>Pending Assignments</h2>
+      <table>
+        <tr><th>Subject</th><th>Task</th><th>Due</th></tr>
+        <tr><td>Web Technologies</td><td>Lab experiments 1-5</td><td>Friday</td></tr>
+        <tr><td>Programming</td><td>Practice sheet 3</td><td>Monday</td></tr>
+        <tr><td>Mathematics</td><td>Tutorial 2</td><td>Wednesday</td></tr>
+      </table>
+    </section>
+ 
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div id="thanks" class="box box-done">Thank you! Your message has been received.</div>
+ 
+      <form action="#thanks" method="get">
+        <label for="n">Full Name *</label>
+        <input type="text" id="n" name="n" required placeholder="Your full name">
+ 
+        <label for="m">E-mail *</label>
+        <input type="email" id="m" name="m" required placeholder="name@example.com">
+        <span class="tip">We will use this e-mail only to reply.</span>
+ 
+        <label for="t">Reason for Contact</label>
+        <select id="t" name="t">
+          <option>Assignment help</option>
+          <option>Fee query</option>
+          <option>General</option>
+        </select>
+ 
+        <label for="msg">Message *</label>
+        <textarea id="msg" name="msg" rows="4" required minlength="10"></textarea>
+        <span class="tip">Write at least 10 characters.</span><br>
+ 
+        <button type="submit" class="go">Send</button>
+        <button type="reset" class="undo">Reset</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>&copy; 2026 Chitkara University | My Campus Hub</footer>
+</body>
+</html>

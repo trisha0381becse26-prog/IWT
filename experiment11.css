@@ -1,0 +1,83 @@
+/* style.css - External stylesheet for Experiment 11 */
+ 
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #333333;
+  background-color: #f4f6f7;
+  margin: 0;
+}
+ 
+header {
+  background-color: #1a5276;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+ 
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+ 
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+ 
+section {
+  background-color: #ffffff;
+  margin-bottom: 16px;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+ 
+.external-note {
+  color: #117a65;
+  font-style: italic;
+}
+ 
+/* Colours: name, hex, rgb, hsl and rgba */
+.c-name { color: tomato; }
+.c-hex  { color: #2e86c1; }
+.c-rgb  { color: rgb(39, 174, 96); }
+.c-hsl  { color: hsl(282, 44%, 47%); }
+.c-rgba { background-color: rgba(231, 76, 60, 0.5); padding: 4px; }
+ 
+/* Typography and text styling */
+.serif {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+}
+.mono {
+  font-family: "Courier New", monospace;
+}
+.upper {
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.spaced {
+  letter-spacing: 3px;
+  word-spacing: 8px;
+}
+.shadow {
+  font-size: 24px;
+  text-shadow: 2px 2px 4px #aaaaaa;
+}
+.underline {
+  text-decoration: underline;
+  text-decoration-color: red;
+}
+.center {
+  text-align: center;
+}
+ 
+footer {
+  background-color: #1a5276;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9rem;
+}

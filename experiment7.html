@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Information Form (Validated)</title>
+</head>
+<body>
+  <h1>Student Information Form</h1>
+  <p>All fields marked with * must be filled correctly.</p>
+ 
+  <form action="#" method="post">
+ 
+    <fieldset>
+      <legend>Personal Information</legend>
+      <table>
+        <tr>
+          <td><label for="sname">Student Name *</label></td>
+          <td><input type="text" id="sname" name="sname" required minlength="3" maxlength="40"
+                     pattern="[A-Za-z ]+" title="Only letters and spaces, 3 to 40 characters"></td>
+        </tr>
+        <tr>
+          <td><label for="fname">Father's Name *</label></td>
+          <td><input type="text" id="fname" name="fname" required minlength="3" maxlength="40"
+                     pattern="[A-Za-z ]+" title="Only letters and spaces, 3 to 40 characters"></td>
+        </tr>
+        <tr>
+          <td><label for="roll">Roll Number *</label></td>
+          <td><input type="text" id="roll" name="roll" required pattern="261[0-9]{7}"
+                     title="10 digits starting with 261" placeholder="2610990381"></td>
+        </tr>
+        <tr>
+          <td><label for="email">E-mail ID *</label></td>
+          <td><input type="email" id="email" name="email" required placeholder="name@example.com"></td>
+        </tr>
+        <tr>
+          <td><label for="phone">Phone *</label></td>
+          <td><input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}"
+                     title="10-digit mobile number starting with 6 to 9"></td>
+        </tr>
+        <tr>
+          <td><label for="pass">Password *</label></td>
+          <td><input type="password" id="pass" name="pass" required minlength="6" maxlength="15"
+                     title="6 to 15 characters"></td>
+        </tr>
+        <tr>
+          <td><label for="age">Age *</label></td>
+          <td><input type="number" id="age" name="age" required min="16" max="35"></td>
+        </tr>
+        <tr>
+          <td><label for="dob">Date of Birth *</label></td>
+          <td><input type="date" id="dob" name="dob" required min="1990-01-01" max="2010-12-31"></td>
+        </tr>
+        <tr>
+          <td>Gender *</td>
+          <td>
+            <input type="radio" id="f" name="gender" value="F" required><label for="f">Female</label>
+            <input type="radio" id="m" name="gender" value="M"><label for="m">Male</label>
+            <input type="radio" id="o" name="gender" value="O"><label for="o">Other</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="state">State *</label></td>
+          <td>
+            <select id="state" name="state" required>
+              <option value="">Select state</option>
+              <option>Punjab</option>
+              <option>Haryana</option>
+              <option>Himachal Pradesh</option>
+              <option>Delhi</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="pin">PIN Code *</label></td>
+          <td><input type="text" id="pin" name="pin" required pattern="[0-9]{6}"
+                     title="Enter a 6-digit PIN code"></td>
+        </tr>
+        <tr>
+          <td><label for="blog">Website</label></td>
+          <td><input type="url" id="blog" name="blog" placeholder="https://example.com"></td>
+        </tr>
+      </table>
+    </fieldset>
+    <br>
+ 
+    <fieldset>
+      <legend>Course Preferences</legend>
+      <p>Preferred program *</p>
+      <input type="radio" id="p1" name="program" value="BE" required><label for="p1">B.E.</label>
+      <input type="radio" id="p2" name="program" value="BCA"><label for="p2">BCA</label>
+      <input type="radio" id="p3" name="program" value="BBA"><label for="p3">BBA</label>
+ 
+      <p><label for="addr">Permanent address * (10 to 120 characters)</label></p>
+      <textarea id="addr" name="addr" rows="4" cols="50" required minlength="10" maxlength="120"></textarea>
+ 
+      <p>
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I declare that all the details given are true *</label>
+      </p>
+    </fieldset>
+    <br>
+ 
+    <button type="submit">Register Now</button>
+    <button type="reset">Clear All</button>
+  </form>
+</body>
+</html>

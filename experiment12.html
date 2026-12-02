@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Trisha</title>
+  <style>
+    /* ===== INHERITANCE ===== */
+    /* font-family and color set on body are inherited by child elements */
+    body {
+      font-family: Verdana, sans-serif;
+      color: #2c3e50;
+      background-color: #eef2f3;
+      margin: 0;
+      padding: 20px;
+    }
+ 
+    /* ===== ELEMENT SELECTORS ===== */
+    h1 { text-align: center; color: #1a5276; }
+    h2 { border-bottom: 2px solid #1a5276; }
+    p  { line-height: 1.6; }
+    table { border-collapse: collapse; width: 100%; }
+ 
+    /* ===== GROUPING SELECTOR ===== */
+    th, td { border: 1px solid #999999; padding: 6px 10px; text-align: left; }
+ 
+    /* ===== CLASS SELECTORS ===== */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin-bottom: 16px;
+    }
+    .note { color: gray; font-style: italic; }
+ 
+    /* ===== ID SELECTOR ===== */
+    #student-name { font-size: 2.2em; letter-spacing: 1px; }
+ 
+    /* ===== ATTRIBUTE SELECTORS ===== */
+    a[href^="https"]    { color: green; font-weight: bold; }  /* starts with */
+    a[href$=".pdf"]     { color: crimson; }                   /* ends with */
+    input[type="text"]  { border: 2px solid #1a5276; }
+    input[type="email"] { border: 2px solid #117a65; }
+ 
+    /* ===== COMBINED SELECTORS ===== */
+    .card p { text-align: justify; }              /* descendant */
+    ul > li { margin-bottom: 4px; }               /* child */
+    h2 + p  { font-weight: bold; }                /* adjacent sibling */
+    p.note  { font-size: 0.9em; }                 /* element + class */
+    li.skill:first-child { color: #c0392b; }      /* class + pseudo-class */
+    li.skill:hover { background-color: #d6eaf8; }
+    tr:nth-child(even) { background-color: #f2f4f4; }
+ 
+    /* ===== INHERIT KEYWORD ===== */
+    nav { color: #1a5276; text-align: center; margin-bottom: 16px; }
+    nav a { color: inherit; text-decoration: none; }  /* takes colour from nav */
+ 
+    /* ===== SPECIFICITY ===== */
+    div          { color: black; }    /* (0,0,1) element */
+    .demo        { color: blue; }     /* (0,1,0) class */
+    div.demo     { color: green; }    /* (0,1,1) element + class */
+    #winner      { color: red; }      /* (1,0,0) ID - highest */
+ 
+    /* Not inherited: border applies only to the box it is set on */
+    .inherit-box { color: #8e44ad; font-style: italic; border: 3px dashed #8e44ad; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1 id="student-name">Trisha</h1>
+ 
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#details">Details</a> |
+    <a href="#skills">Skills</a> |
+    <a href="#spec">Specificity</a>
+  </nav>
+ 
+  <section class="card" id="about">
+    <h2>About Me</h2>
+    <p>First-year B.E. (CSE) student at Chitkara University, learning web technologies.</p>
+    <p>I enjoy building small projects using HTML, CSS and Python.</p>
+    <p class="note">Note: this paragraph is styled by the p.note rule.</p>
+  </section>
+ 
+  <section class="card" id="details">
+    <h2>Student Details</h2>
+    <table>
+      <tr><th>Name</th><td>Trisha</td></tr>
+      <tr><th>Roll No.</th><td>2610990381</td></tr>
+      <tr><th>Group</th><td>iAlpha - Group 15</td></tr>
+      <tr><th>Course</th><td>B.E. (CSE), Semester 1</td></tr>
+    </table>
+  </section>
+ 
+  <section class="card" id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li class="skill">C Programming</li>
+      <li class="skill">Python</li>
+      <li class="skill">HTML5 and CSS3</li>
+    </ul>
+    <p>Useful links:</p>
+    <ul>
+      <li><a href="https://www.chitkara.edu.in">University website (https link)</a></li>
+      <li><a href="notes/syllabus.pdf">Syllabus (PDF file)</a></li>
+      <li><a href="about_me.html">My profile page (normal link)</a></li>
+    </ul>
+    <h2>Contact Me</h2>
+    <form>
+      <p><input type="text" placeholder="Your name"></p>
+      <p><input type="email" placeholder="Your email"></p>
+    </form>
+  </section>
+ 
+  <section class="card" id="spec">
+    <h2>Specificity and Inheritance</h2>
+    <div>Only the element rule applies: black</div>
+    <div class="demo">div.demo (0,1,1) beats .demo (0,1,0): green</div>
+    <div class="demo" id="winner">#winner (1,0,0) beats the class rules: red</div>
+    <div class="demo" style="color: purple;">Inline style beats every selector: purple</div>
+    <div class="inherit-box">
+      This box sets colour and font-style.
+      <span>This span inherits them, but not the border.</span>
+    </div>
+  </section>
+ 
+  <footer>
+    <p class="note">&copy; 2026 Chitkara University | Trisha (2610990381)</p>
+  </footer>
+</body>
+</html>
